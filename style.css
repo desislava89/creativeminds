@@ -1,0 +1,113 @@
+/* Основни настройки */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    background-color: #f9fafb;
+}
+
+/* Контейнер за подравняване */
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+/* Header */
+.site-header {
+    background-color: #111827;
+    color: white;
+    padding: 1rem 0;
+}
+.site-header .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+}
+.site-header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+}
+.site-header nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+}
+.site-header nav ul li a:hover {
+    text-decoration: underline;
+}
+.btn {
+    padding: 0.5rem 1rem;
+    background-color: #2563eb;
+    color: white;
+    text-decoration: none;
+    border-radius: 0.5rem;
+    font-weight: 600;
+}
+.btn:hover { background-color: #1d4ed8; }
+
+/* Hero */
+.hero {
+    background: url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d?q=80&w=1200&auto=format&fit=crop') center/cover no-repeat;
+    color: white;
+    text-align: center;
+    padding: 8rem 0;
+}
+.hero h1 { font-size: 3rem; margin-bottom: 1rem; }
+.hero p { font-size: 1.25rem; margin-bottom: 2rem; }
+
+/* Cards */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+.card {
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: 1rem;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+.card img {
+    width: 100%;
+    border-radius: 0.75rem;
+    margin-bottom: 1rem;
+}
+.card h3 {
+    margin-bottom: 0.5rem;
+}
+.card p { font-size: 0.95rem; }
+
+/* Footer */
+.site-footer {
+    background-color: #111827;
+    color: #e5e7eb;
+    padding: 4rem 0 2rem 0;
+}
+.site-footer h4 { margin-bottom: 0.5rem; font-size: 1.1rem; }
+.site-footer ul { list-style: none; padding: 0; margin: 0; }
+.site-footer ul li { margin-bottom: 0.5rem; }
+.site-footer ul li a { color: #e5e7eb; text-decoration: none; }
+.site-footer ul li a:hover { text-decoration: underline; }
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.8rem;
+    border-top: 1px solid #374151;
+    padding-top: 1rem;
+}
